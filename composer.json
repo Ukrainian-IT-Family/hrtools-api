@@ -16,7 +16,7 @@
         "lcobucci/jwt": "^5.0",
         "league/flysystem-aws-s3-v3": "^3.2",
         "pda/pheanstalk": "^8.0",
-        "predis/predis": "^2.3",
+        "predis/predis": "^3.0",
         "sentry/sentry-laravel": "^4.0",
         "tymon/jwt-auth": "^2.3"
     },
